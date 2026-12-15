@@ -32,6 +32,21 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#918c86;font-size:.
 @media(max-width:760px){nav{gap:12px}nav a{font-size:.8rem}.about{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{min-height:650px}}
 @media(max-width:470px){.nav{height:68px}.brand{font-size:.95rem}nav a{display:none}.hero{min-height:620px}}
 </style>
+ .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border: 2px solid #b51f2b;
+  border-radius: 8px;
+  display: block;
+}
 </head>
 <body>
 <header><div class="wrap nav"><div class="brand">MK <span>VOODOO</span></div><nav><a href="#o-klubu" data-bs="O klubu" data-en="About">O klubu</a><a href="#aktivnosti" data-bs="Aktivnosti" data-en="Activities">Aktivnosti</a><a href="#identitet" data-bs="Identitet" data-en="Identity">Identitet</a><button class="lang" id="lang">EN</button></nav></div></header>
@@ -75,4 +90,19 @@ document.getElementById('year').textContent=new Date().getFullYear();
 let english=false;
 document.getElementById('lang').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'bs';document.querySelectorAll('[data-bs]').forEach(el=>el.textContent=english?el.dataset.en:el.dataset.bs);document.getElementById('lang').textContent=english?'BS':'EN';});
 </script>
+
+<section id="galerija" class="section">
+  <h2 class="section-title">GALERIJA</h2>
+  <div class="rule"></div>
+  <div class="gallery">
+    <img src="1781728758662.png" alt="MK VOODOO fotografija 1">
+    <img src="1786815163229.png" alt="MK VOODOO fotografija 2">
+    <img src="1d767fbe5d047c807acc3ed27e68d9c7_0.webp" alt="MK VOODOO fotografija 3">
+    <img src="FB_IMG_1665436246566.jpg" alt="MK VOODOO fotografija 4">
+    <img src="IMG_20210530_133555_004.jpg" alt="MK VOODOO fotografija 5">
+    <img src="Pika AI_1786987639984.png" alt="MK VOODOO fotografija 6">
+    <img src="file_00000000ee7c82108f31467f21a6e277.png" alt="MK VOODOO fotografija 7">
+  </div>
+</section>
+
 </body></html>
